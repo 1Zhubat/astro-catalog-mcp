@@ -1,0 +1,13 @@
+{
+  "data": "local-data",
+  "jar": "tools/stilts.jar",
+  "topcat_jar": "tools/topcat-full.jar",
+  "catalogs": {
+    "lamost": "lamost.fits.gz",
+    "sdss": "sdss_stars.csv",
+    "gri": "gri.fits",
+    "uv": "uv.fits",
+    "dr16q": "dr16q.fits",
+    "milliquas": "milliquas.fits"
+  }
+}

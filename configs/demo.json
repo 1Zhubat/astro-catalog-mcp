@@ -1,0 +1,11 @@
+{
+  "files": {"lamost": "../data/lamost_demo.csv", "sdss": "../data/sdss_demo.csv"},
+  "steps": [
+    {
+      "op": "join", "in": "lamost", "right": "sdss", "on": "sky",
+      "left_coords": ["ra", "dec", "deg"], "right_coords": ["ra", "dec", "deg"],
+      "radius": 1, "how": "anti", "out": "unmatched"
+    },
+    {"op": "stack", "in": "sdss", "right": "unmatched", "out": "combined"}
+  ]
+}

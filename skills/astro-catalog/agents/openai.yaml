@@ -1,0 +1,4 @@
+interface:
+  display_name: "天文星表助手"
+  short_description: "合成本地星表、查询和匹配 Gaia DR3、在 TOPCAT 中打开结果"
+  default_prompt: "请用 $astro-catalog 检查本地星表，沿用原流程合并小天区的恒星并生成质量报告。"
