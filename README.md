@@ -56,7 +56,7 @@ Each point represents one Gaia ID. Color encodes BP − RP, increasing to the ri
 
 ## Quick start
 
-Clone the repository or extract the [source ZIP](https://github.com/1Zhubat/astro-catalog-mcp/archive/refs/heads/main.zip). Open a terminal in the project directory with Python 3.10 or newer. The examples use PowerShell. On macOS or Linux, create the environment with `python3 -m venv .venv` and activate it with `source .venv/bin/activate`.
+Clone the repository or extract the [v1.0.1 source ZIP](https://github.com/1Zhubat/astro-catalog-mcp/releases/download/v1.0.1/astro-catalog-mcp-1.0.1.zip). Open a terminal in the project directory with Python 3.10 or newer. The examples use PowerShell. On macOS or Linux, create the environment with `python3 -m venv .venv` and activate it with `source .venv/bin/activate`.
 
 ```powershell
 python -m venv .venv
@@ -92,7 +92,7 @@ The installer generates launch settings under `dist/mcp/`. It edits client setti
 
 ## Reproduce the figures
 
-Use the [current source tree](https://github.com/1Zhubat/astro-catalog-mcp/tree/main) for the [plotting example](examples/plot_workflow.py). The original survey catalogs and Gaia cache are **not bundled**. Your counts will depend on your inputs.
+The [plotting script](examples/plot_workflow.py) is included from v1.0.1 onward. The original survey catalogs and Gaia cache are **not bundled**. Your counts will depend on your inputs.
 
 1. Copy [configs/example.json](configs/example.json) to `configs/local.json`. Set `data`, `catalogs.sdss` and `catalogs.lamost`. Relative data roots resolve from the project directory.
 2. Supply an SDSS **stars-only CSV** with `specObjID, ra, dec, class, subclass` and a LAMOST FITS table with `obsid, ra, dec, class, subclass`. Use ICRS coordinates in degrees. The stellar workflow selects LAMOST rows with `class == "STAR"`.

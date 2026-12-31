@@ -10,6 +10,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
+from astro_catalog import __version__
 from astro_catalog.mcp_tools import TOOLS
 
 GUIDES = {
@@ -45,7 +46,7 @@ async def serve(options):
         raise ValueError("找不到星表 Python 解释器。")
     output = str(options.output_root.resolve())
     roots = [str(path.resolve(strict=True)) for path in options.read_root]
-    server = Server("astro-catalog", version="1.0.0", instructions=INSTRUCTIONS)
+    server = Server("astro-catalog", version=__version__, instructions=INSTRUCTIONS)
     limiter = anyio.Semaphore(1)
 
     @server.list_resources()

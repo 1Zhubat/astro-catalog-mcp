@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "astro-workflow-catalog"
-version = "1.0.0"
+version = "1.0.1"
 description = "Astronomical catalog crossmatching and Gaia analysis with a CLI, MCP server and optional agent skill"
 readme = "README.md"
 license = "MIT"

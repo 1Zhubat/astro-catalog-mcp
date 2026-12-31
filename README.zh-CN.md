@@ -56,7 +56,7 @@
 
 ## 离线演示
 
-下载并解压[当前源码](https://github.com/1Zhubat/astro-catalog-mcp/archive/refs/heads/main.zip)，在项目根目录打开终端。以下为 Windows PowerShell 示例，需要 Python 3.10 或更高版本。
+下载并解压 [v1.0.1 源码包](https://github.com/1Zhubat/astro-catalog-mcp/releases/download/v1.0.1/astro-catalog-mcp-1.0.1.zip)，在项目根目录打开终端。以下为 Windows PowerShell 示例，需要 Python 3.10 或更高版本。
 
 ```powershell
 python -m venv .venv
@@ -85,7 +85,7 @@ python scripts/verify_mcp.py
 
 ## 复现案例
 
-请使用包含[示例绘图脚本](examples/plot_workflow.py)的 [main 分支源码](https://github.com/1Zhubat/astro-catalog-mcp/tree/main)。仓库未附原始巡天星表或 Gaia 缓存。输入数据版本或覆盖范围不同，结果数量也会不同。
+从 v1.0.1 起，源码包已包含[示例绘图脚本](examples/plot_workflow.py)。仓库未附原始巡天星表或 Gaia 缓存。输入数据版本或覆盖范围不同，结果数量也会不同。
 
 1. 将 [configs/example.json](configs/example.json) 复制为 `configs/local.json`，设置 `data`、`catalogs.sdss` 和 `catalogs.lamost`。相对数据根目录按项目目录解析。
 2. 准备**只包含恒星的 SDSS CSV**，需要 `specObjID, ra, dec, class, subclass` 列。LAMOST FITS 需要 `obsid, ra, dec, class, subclass` 列，程序会选取 `class == "STAR"` 的行。两表的 ICRS 赤经和赤纬均使用度。
